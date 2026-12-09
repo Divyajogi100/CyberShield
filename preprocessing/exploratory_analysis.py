@@ -87,7 +87,7 @@ plt.close()
 
 plt.figure(figsize=(8, 5))
 
-data["traffic_volume"].plot(kind="hist", bins=5)
+data["traffic_volume"].plot(kind="hist", bins=5 ,  edgecolor="black")
 
 plt.title("Network Traffic Volume Distribution")
 plt.xlabel("Traffic Volume")
